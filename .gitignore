@@ -36,3 +36,16 @@ yarn-error.log*
 # Misc
 .DS_Store
 *.pem
+
+# Секреты и локальные переменные
+.env
+.env.*
+!.env.example
+*.cookies.txt
+cookies.txt
+
+# Зависимости и артефакты сборки
+node_modules/
+dist/
+.turbo/
+apps/back/src/generated/prisma/
